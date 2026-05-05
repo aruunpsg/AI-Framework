@@ -1,0 +1,11 @@
+# --- Core frameworks ---
+pydantic>=2.6
+pydantic[email]>=2.6        # adds EmailStr support
+
+# --- LangChain stack ---
+langchain>=0.3
+langchain-core>=0.3
+langchain-openai>=0.2       # only needed if you call OpenAI
+
+# --- Workflow engine ---
+langgraph>=0.2

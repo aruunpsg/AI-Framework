@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Secrets
+.env
+*.env
+
+# Slide build artefacts (the .pptx lives at the repo root, not in slides/)
+slides/node_modules/
+slides/package.json
+slides/package-lock.json
+slides/AI_Frameworks_Session.pptx
+slides/AI_Frameworks_Session.pdf
+slides/slide-*.jpg
+slides/qa/
+slides/qa2/
